@@ -329,11 +329,17 @@ footer{border-color:var(--goldline)}
   -webkit-mask-composite:source-in;mask-image:radial-gradient(ellipse 60% 75% at 50% 42%,#000 55%,transparent 100%),linear-gradient(to bottom,#000 70%,transparent 100%);mask-composite:intersect}
 .frame .ph img{filter:contrast(1.06) saturate(.95) brightness(.95)}
 @media (max-width:640px){.frame{min-height:0}.frame .ph{width:120%}.mega{font-size:9.4vw!important;top:84px!important}}
+
+/* loader name in soft gold */
+#loader .badge{width:auto;height:auto;border-radius:0;background:linear-gradient(180deg,rgba(250,236,190,.95) 0%,rgba(232,206,140,.85) 45%,rgba(201,168,98,.55) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;font-family:'Outfit',sans-serif;font-weight:900;font-size:clamp(30px,5vw,64px);letter-spacing:-.03em;
+  box-shadow:none;filter:drop-shadow(0 0 26px rgba(212,175,55,.35));padding:0 20px;white-space:nowrap;animation:glowName 1.6s ease-in-out infinite alternate}
+@keyframes glowName{from{opacity:.75;transform:scale(.98)}to{opacity:1;transform:scale(1)}}
 </style>
 </head>
 <body>
 
-<div id="loader"><canvas id="lc"></canvas><div class="badge">BVK</div></div>
+<div id="loader"><canvas id="lc"></canvas><div class="badge">Bharath V Kumar</div></div>
 <div id="progress"></div>
 <div class="edge"></div>
 <div class="cursors" id="cursors"></div>
