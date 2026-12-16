@@ -527,6 +527,19 @@ const projects = [
     ],
     tools:['Google Apps Script','HTML','CSS','JavaScript','Google Sheets'], mock:'bis' },
 
+  { id:'vsl', cat:'Flagship', size:'big', badge:'New', year:'2026',
+    title:'Vehicle Service Ledger',
+    sum:'An installable web app that turns workshop invoice PDFs into a vehicle-by-vehicle service history, catching overcharges, missed warranty claims and services coming due.',
+    metric:'11', metricLbl:'pages, from fleet view to GST and warranty',
+    bullets:[
+      'Runs on its own PostgreSQL database (Supabase), not Google Sheets; every save goes through a database function, so an invoice and all its lines are written together or not at all.',
+      'New invoice PDFs dropped into a Google Drive folder are read into an Inbox by Gemini within minutes; anything it cannot read waits for entry with the PDF beside the form.',
+      'Rule checks flag GST and arithmetic errors, lines billed above the agreed or last-paid rate, parts that failed again inside warranty, and bills above the approved estimate.',
+      'Predicts each vehicle\'s next periodic service by date and kilometres from its own daily running, and tracks fuel mileage in km per litre.',
+      'Admin, editor and viewer logins enforced by row level security inside the database; installs as an offline-ready app on phone or computer.'
+    ],
+    tools:['JavaScript','Supabase','PostgreSQL','PWA','Gemini','GitHub Pages'] },
+
   { id:'invoice', cat:'Automation', size:'big', year:'2026',
     title:'Invoice PDF to Excel Web App',
     sum:'A cloud service that reads unstructured vendor invoice PDFs and returns clean, validated line-item data.',
